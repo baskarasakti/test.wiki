@@ -1,0 +1,1 @@
+# Yang tidak tahu silahkan bertanya saja!
